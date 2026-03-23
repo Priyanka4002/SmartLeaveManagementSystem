@@ -1,0 +1,18 @@
+﻿@model IEnumerable<LeaveBalance>
+
+<h3>My Leave Balance</h3>
+
+<table class="table table-striped">
+    <tr>
+        <th>Leave Type</th>
+        <th>Balance</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.LeaveType.LeaveName</td>
+            <td>@item.Balance</td>
+        </tr>
+    }
+</table>

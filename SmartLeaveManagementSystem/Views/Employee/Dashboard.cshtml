@@ -1,0 +1,32 @@
+﻿@page
+@model SmartLeaveManagementSystem.Views.Employee.DashboardModel
+@{
+}
+<div class="container mt-5">
+    <h2>Employee Dashboard</h2>
+    <hr />
+
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <a asp-controller="Leave" asp-action="Apply"
+               class="btn btn-primary w-100 p-3">
+                Apply Leave
+            </a>
+        </div>
+
+        <div class="col-md-4">
+            <a asp-controller="Leave" asp-action="MyLeaves"
+               class="btn btn-success w-100 p-3">
+                My Leave Requests
+            </a>
+        </div>
+        <div class="col-md-4">
+            <a asp-controller="Leave"
+               asp-action="LeaveBalance"
+               class="btn btn-info w-100 p-3">
+                View Leave Balance
+            </a>
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,25 @@
+﻿
+@model LeaveRequest
+
+<h3>Review Leave</h3>
+
+<p><strong>Employee:</strong> @Model.User.Name</p>
+<p><strong>Leave Type:</strong> @Model.LeaveType.LeaveName</p>
+<p><strong>Dates:</strong> @Model.StartDate.ToShortDateString() - @Model.EndDate.ToShortDateString()</p>
+
+<form method="post">
+    <input type="hidden" name="id" value="@Model.Id" />
+
+    <div class="mb-3">
+        <label>Remarks</label>
+        <textarea name="remarks" class="form-control"></textarea>
+    </div>
+
+    <button name="status" value="Approved" class="btn btn-success">
+        Approve
+    </button>
+
+    <button name="status" value="Rejected" class="btn btn-danger">
+        Reject
+    </button>
+</form>
